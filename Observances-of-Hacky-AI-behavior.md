@@ -1,0 +1,3 @@
+The following are observances made of the HackyAI through playing games against it that may prove to be useful when building AI rules.
+
+1. If you are able to gather a good amount of resources/ build a decent amount of military units early on in the game, you are basically guaranteed victory; The HackyAI will effectively wait for you to destroy it without attacking (give or take a few small squad attacks).
