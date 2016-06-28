@@ -34,9 +34,10 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. Squad composition.
     - ex. Random units in squad, long range with infantry, etc.
 1. Kill box (lure enemy defenders into kill heavy kill zone)
-1. multi forked attacks
+1. Multi forked attacks
 1. Attack when enemy attacks
-
+1. Attack timing
+    - In some scenarios, a rush is more feasible than in others (see observances page).
 
 ## Tactical ##
 
