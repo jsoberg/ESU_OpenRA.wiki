@@ -8,7 +8,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. Never have an empty build queue.
 1. Harvesters should never be idle.
 1. Ore refineries should be placed as close to resources as possible.
-1. if you have no income sell a building to rebuild harvesters
+
 
 ### Tunable ###
 
@@ -24,6 +24,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
 
 #### Defense ####
 1. Amount of units to leave near base for static defense.
+     Do we pull these if the attack is X% successful to provide mop-up?
 
 #### Offense ####
 1. Squad size.
