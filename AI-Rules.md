@@ -26,7 +26,8 @@ The following is a set of possible tactical and strategic rules for the AI to be
 
 #### Defense ####
 1. Amount of units to leave near base for static defense.
-     Do we pull these if the attack is X% successful to provide mop-up?
+     - Do we pull these if the attack is X% successful to provide mop-up?
+1. Amount of time/ resources to spend on defensive buildings (tesla coil, flame tower, etc.)
 
 #### Offense ####
 1. Squad size.
