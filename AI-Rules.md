@@ -1,6 +1,8 @@
 The following is a set of possible tactical and strategic rules for the AI to be built.
 
-[Possible resources for building rules.](https://github.com/jsoberg/ESU_OpenRA/wiki/Online-Resources-for-Strategy-and-Tactics)
+- [Possible resources for building rules.](https://github.com/jsoberg/ESU_OpenRA/wiki/Online-Resources-for-Strategy-and-Tactics)
+
+- [HackyAI Observances](https://github.com/jsoberg/ESU_OpenRA/wiki/Observances-of-Hacky-AI-behavior)
 
 #Possible Rules#
 ## Strategic ##
