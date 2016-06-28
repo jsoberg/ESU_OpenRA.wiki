@@ -10,7 +10,8 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. Never have an empty build queue.
 1. Harvesters should never be idle.
 1. Ore refineries should be placed as close to resources as possible.
-
+1. Try to assume where the opponent will be.
+    - It is easy to assume that the player will lie somewhere along the edge of the map, more than likely directly across from where the player is. Scouting these areas first will hopefully save time and allow a strategy against the opponent to be built earlier.
 
 ### Tunable ###
 
