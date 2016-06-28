@@ -1,0 +1,43 @@
+The following is a set of possible tactical and strategic rules for the AI to be built.
+
+#Possible Rules#
+## Strategic ##
+### Static ###
+1. Never have an empty build queue.
+1. Harvesters should never be idle.
+1. Ore refineries should be placed as close to resources as possible.
+
+### Tunable ###
+
+#### Misc ####
+1. Enemy assessment.
+    - Number of scouts to use to explore, how quickly to begin scouting, etc.
+1. Amount of money to hold.
+    - If $XXX is reached, automatically buy a unit/building.
+        - ex. Harvesters/ Ore refineries can always be produced.
+1. Variables for base expansion.
+    - When to build another construction yard.
+1. Units/buildings to sell if immediate resources are necessary. 
+
+#### Defense ####
+1. Amount of units to leave near base for static defense.
+
+#### Offense ####
+1. Squad size.
+1. Squad composition.
+    - ex. Random units in squad, long range with infantry, etc.
+
+
+
+## Tactical ##
+
+### Static ###
+1. Always protect the construction yard.
+    - If there is only one construction yard and it is under attack, put all forces on defending it.
+
+### Tunable ###
+1. When a squad should retreat.
+    - Amount of damage to be inflicted before we should retreat to heal, etc.
+1. When to attack.
+     - How many squads/units before an attack.
+     - Possibly ties in with the "Enemy Assessment" strategic rule from above.
