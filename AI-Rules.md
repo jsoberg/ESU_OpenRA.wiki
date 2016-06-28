@@ -36,6 +36,8 @@ The following is a set of possible tactical and strategic rules for the AI to be
 ### Static ###
 1. Always protect the construction yard.
     - If there is only one construction yard and it is under attack, put all forces on defending it.
+1. Make destroying harvesters/ refineries a priority.
+    - Destroying the enemy's economy will often lead to victory.
 
 ### Tunable ###
 1. When a squad should retreat.
