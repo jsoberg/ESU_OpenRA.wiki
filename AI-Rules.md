@@ -8,7 +8,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
 ## Strategic ##
 ### Static ###
 1. Never have an empty build queue.
-1. Harvesters should never be idle.
+1. As long as Ore refineries exist, Harvesters should never be idle.
 1. Ore refineries should be placed as close to resources as possible.
 1. Repair damaged items whenever feasible
 1. Try to assume where the opponent will be.
