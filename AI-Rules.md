@@ -13,6 +13,8 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. Repair damaged items whenever feasible
 1. Try to assume where the opponent will be.
     - It is easy to assume that the player will lie somewhere along the edge of the map, more than likely directly across from where the player is. Scouting these areas first will hopefully save time and allow a strategy against the opponent to be built earlier.
+1. Use less important buildings as a buffer.
+    - If unnecessary or duplicate buildings are built, they should be placed on the outskirts of the base in order to act as a buffer against an attack. This will give the AI more time to defend the important buildings (Construction Yard, Ore Refineries, Power Plants) in the middle.
 
 ### Tunable ###
 1.  Build a new power plant if power drops below XX
