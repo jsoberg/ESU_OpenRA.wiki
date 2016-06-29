@@ -10,24 +10,28 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. Never have an empty build queue.
 1. Harvesters should never be idle.
 1. Ore refineries should be placed as close to resources as possible.
+1. Repair damaged items whenever feasible
 1. Try to assume where the opponent will be.
     - It is easy to assume that the player will lie somewhere along the edge of the map, more than likely directly across from where the player is. Scouting these areas first will hopefully save time and allow a strategy against the opponent to be built earlier.
 
 ### Tunable ###
+1.  Build a new power plant if power drops below XX
 
 #### Misc ####
 1. Enemy assessment.
     - Number of scouts to use to explore, how quickly to begin scouting, etc.
 1. Amount of money to hold.
-    - If $XXX is reached, automatically buy a unit/building.
+    - If funds decrease to $XXXX, automatically buy a unit/building.
         - ex. Harvesters/ Ore refineries can always be produced.
 1. Variables for base expansion.
     - When to build another construction yard.
 1. Units/buildings to sell if immediate resources are necessary. 
+    - Sell defensive structure if not used for XXXX ticks
 
 #### Defense ####
 1. Amount of units to leave near base for static defense.
      - Do we pull these if the attack is X% successful to provide mop-up?
+     - Artillery is essential for base defense.  Also useful for providing cover to harvesters in ore fields.
 1. Amount of time/ resources to spend on defensive buildings (tesla coil, flame tower, etc.)
 
 #### Offense ####
