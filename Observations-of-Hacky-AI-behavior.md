@@ -1,4 +1,4 @@
-The following are observances made of the HackyAI through playing games against it that may prove to be useful when building AI rules.
+The following are observations made of the HackyAI through playing games against it that may prove to be useful when building AI rules.
 
 1. If you are able to gather a good amount of resources/ build a decent amount of military units early on in the game, you are basically guaranteed victory; The HackyAI will effectively wait for you to destroy it without attacking (give or take a few small squad attacks).
 1. The AI seems to place defensive buildings somewhat randomly; In most games, instead of placing a majority of the defensive buildings near the command center and resources (as expected), they were placed further out of the AI's base. In most games, this means that if you can clear the defensive buildings that are on the outskirts of the AI's base you're free to take the rest of the base without much trouble.
