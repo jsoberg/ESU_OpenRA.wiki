@@ -49,6 +49,8 @@ The following is a set of possible tactical and strategic rules for the AI to be
    - Or...right after an enemy attack is repulsed?
 1. Attack timing
     - In some scenarios, a rush is more feasible than in others (see observances page).
+1. Every attack should have a goal
+    - Goal should drive force size [harvester-small force; construction yard - large force]
 
 ## Tactical ##
 
@@ -57,12 +59,16 @@ The following is a set of possible tactical and strategic rules for the AI to be
     - If there is only one construction yard and it is under attack, put all forces on defending it.
 1. Make destroying harvesters/ refineries a priority.
     - Destroying the enemy's economy will often lead to victory.
+1. When attacking the enemy base, the Construction Yard should be the main priority
 1. Invest a few extra $$ in stealth, as its far more survivable.  A stealth pillbox is much better than a regular pillbox, even though it costs more.
 1.  If possible, avoid ore fields where harvesters have been killed.
+
 
 ### Tunable ###
 1. When a squad should retreat.
     - Amount of damage to be inflicted before we should retreat to heal, etc.
+    - Ratio of enemy to attacking force.  Retreat when sufficiently outnumbered and more than TBD distant from goal
+    - Do not retreat if attacking the main goal
 1. When to attack.
      - How many squads/units before an attack.
      - Possibly ties in with the "Enemy Assessment" strategic rule from above.
