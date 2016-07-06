@@ -11,12 +11,13 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. As long as Ore refineries exist, Harvesters should never be idle.
 1. Ore refineries should be placed as close to resources as possible.
     - Question: In order for optimal resource placement initially, the MCV will have to search a bit for resources, since they are often not always at the exact spot where the MCV is placed. Should we use the MCV to search for the closest resources before building the initial command center, wasting precious time but giving us more optimal resource gathering?
-    - Question Response:  My own observation is that there is usually an ore field very close to where the MCV is placed when the game starts.  Since the MCV is slow, moving it just wastes time that could be used for building up infrastructure.  Fast, low cost actors should be used to locate other ore fields.
+    - Question Response:  My own observation is that there is usually an ore field very close to where the MCV is placed when the game starts.  Since the MCV is slow, moving it just wastes time that could be used for building up infrastructure.  Fast, low cost actors (scouts) should be used to locate other ore fields.
 1. Repair damaged items whenever feasible
 1. Try to assume where the opponent will be.
     - It is easy to assume that the player will lie somewhere along the edge of the map, more than likely directly across from where the player is. Scouting these areas first will hopefully save time and allow a strategy against the opponent to be built earlier.
 1. Use less important buildings as a buffer.
     - If unnecessary or duplicate buildings are built, they should be placed on the outskirts of the base in order to act as a buffer against an attack. This will give the AI more time to defend the important buildings (Construction Yard, Ore Refineries, Power Plants) in the middle.
+    - Alternate approach:  Why not just use defenses as a buffer?  I've found artillery to be excellent for this purpose as it can hit incoming forces well before they get close enough to take out buildings.
 
 ### Tunable ###
 1.  Build a new power plant if power drops below XX
@@ -55,6 +56,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
     - If there is only one construction yard and it is under attack, put all forces on defending it.
 1. Make destroying harvesters/ refineries a priority.
     - Destroying the enemy's economy will often lead to victory.
+1. Invest a few extra $$ in stealth, as its far more survivable.  A stealth pillbox is much better than a regular pillbox, even though it costs more.
 
 ### Tunable ###
 1. When a squad should retreat.
