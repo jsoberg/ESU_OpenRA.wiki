@@ -28,6 +28,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
 #### Misc ####
 1. Enemy assessment.
     - Number of scouts to use to explore, how quickly to begin scouting, etc.
+        - Note: Dogs are cited as being one of the best scouting units [(github.com)](https://github.com/OpenRA/OpenRA/wiki/The-New-Players-Guide-to-OpenRA). While they are relatively weak defensively, they are quick and cheap to build.
 1. Amount of money to hold.
     - If funds decrease to $XXXX, automatically buy a unit/building.
         - ex. Harvesters/ Ore refineries can always be produced.
