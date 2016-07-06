@@ -18,6 +18,8 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. Use less important buildings as a buffer.
     - If unnecessary or duplicate buildings are built, they should be placed on the outskirts of the base in order to act as a buffer against an attack. This will give the AI more time to defend the important buildings (Construction Yard, Ore Refineries, Power Plants) in the middle.
     - Alternate approach:  Why not just use defenses as a buffer?  I've found artillery to be excellent for this purpose as it can hit incoming forces well before they get close enough to take out buildings.
+1. Spread out locations of power plants.
+    - This will make sure that if the base is attacked/ nuked, not all power will be lost at once.
 
 ### Tunable ###
 1.  Build a new power plant if power drops below XX
