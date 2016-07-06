@@ -11,7 +11,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. As long as Ore refineries exist, Harvesters should never be idle.
 1. Ore refineries should be placed as close to resources as possible.
     - Question: In order for optimal resource placement initially, the MCV will have to search a bit for resources, since they are often not always at the exact spot where the MCV is placed. Should we use the MCV to search for the closest resources before building the initial command center, wasting precious time but giving us more optimal resource gathering?
-    - Question Response:  My own observation is that there is usually an ore field very close to where the MCV is placed when the game starts.  Since the MCV is slow, moving it just wastes time that could be used for building up infrastructure.  Fast, low cost actors (scouts) should be used to locate other ore fields.
+    - Question Response:  My own observation is that there is usually an ore field very close to where the MCV is placed when the game starts.  Since the MCV is slow, moving it just wastes time that could be used for building up infrastructure.  Fast, low cost actors (scouts) should be used to locate other ore fields.  Dogs are great for this purpose (cheap, fast and lethal to infantry).
 1. Repair damaged items whenever feasible
 1. Try to assume where the opponent will be.
     - It is easy to assume that the player will lie somewhere along the edge of the map, more than likely directly across from where the player is. Scouting these areas first will hopefully save time and allow a strategy against the opponent to be built earlier.
