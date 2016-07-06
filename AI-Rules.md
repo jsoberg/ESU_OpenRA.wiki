@@ -61,3 +61,4 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. When to attack.
      - How many squads/units before an attack.
      - Possibly ties in with the "Enemy Assessment" strategic rule from above.
+1. Collect stats on weapons that are most effective in the current scenario (max kill; min death, cost).  Build more of those.
