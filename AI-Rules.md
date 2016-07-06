@@ -21,6 +21,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
 
 ### Tunable ###
 1.  Build a new power plant if power drops below XX
+1.  Observations that deal with mobile forces should timeout or fade over time; observations about fixed structures need not time out (unless those structures are destroyed)
 
 #### Misc ####
 1. Enemy assessment.
