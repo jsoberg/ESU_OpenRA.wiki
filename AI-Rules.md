@@ -46,6 +46,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. Kill box (lure enemy defenders into kill heavy kill zone)
 1. Multi forked attacks
 1. Attack when enemy attacks
+   - Or...right after an enemy attack is repulsed?
 1. Attack timing
     - In some scenarios, a rush is more feasible than in others (see observances page).
 
@@ -57,6 +58,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. Make destroying harvesters/ refineries a priority.
     - Destroying the enemy's economy will often lead to victory.
 1. Invest a few extra $$ in stealth, as its far more survivable.  A stealth pillbox is much better than a regular pillbox, even though it costs more.
+1.  If possible, avoid ore fields where harvesters have been killed.
 
 ### Tunable ###
 1. When a squad should retreat.
