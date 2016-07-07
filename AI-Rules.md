@@ -15,6 +15,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
 1. Repair damaged items whenever feasible
 1. Try to assume where the opponent will be.
     - It is easy to assume that the player will lie somewhere along the edge of the map, more than likely directly across from where the player is. Scouting these areas first will hopefully save time and allow a strategy against the opponent to be built earlier.
+    -Consider X scouts build, send in 360/x angle directions towards edge of map, should uncover resources and enemies. If they reach destination, then head to destination of next scout on clockwise order 
 1. Use less important buildings as a buffer.
     - If unnecessary or duplicate buildings are built, they should be placed on the outskirts of the base in order to act as a buffer against an attack. This will give the AI more time to defend the important buildings (Construction Yard, Ore Refineries, Power Plants) in the middle.
     - Alternate approach:  Why not just use defenses as a buffer?  I've found artillery to be excellent for this purpose as it can hit incoming forces well before they get close enough to take out buildings.
@@ -34,6 +35,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
         - ex. Harvesters/ Ore refineries can always be produced.
 1. Variables for base expansion.
     - When to build another construction yard.
+        *When rate of income is below X (suggests ore field have been depleted)
 1. Units/buildings to sell if immediate resources are necessary. 
     - Sell defensive structure if not used for XXXX ticks
 
@@ -55,6 +57,10 @@ The following is a set of possible tactical and strategic rules for the AI to be
     - In some scenarios, a rush is more feasible than in others (see observances page).
 1. Every attack should have a goal
     - Goal should drive force size [harvester-small force; construction yard - large force]
+1. Formations
+    -I found a highly effective formation was simply to have about 6 mammoth tanks backed by 8 v2 rockets, I placed them near the enemy and they slaughtered anything that came by, if a unit was damaged I'd repair it, then return it. When the squad grew to 10 mammoth and 12 v2's, I built 6-8 migs, and launched my nuke on their defenses, migs cleaned up teslas, troops went in, game over. The attacking troops attacked without coordination making them easily slaughtered. Next time I play I'll keep a few faster tanks to take out the enemy v2 rockets. Also I grouped my forces into close combat and ranged, and ensure the ranged were in back, then had every unit target the same enemy unit in turn, from heaviest to weakest. 
+1. Enemy unit targeting? 
+
 
 ## Tactical ##
 
