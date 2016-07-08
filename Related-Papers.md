@@ -5,3 +5,5 @@ This page will hold previously published papers relating to the Open RA research
 * [Imitative Learning for Real-Time Strategy Games (Gemine, Safadi, et all)](http://www.montefiore.ulg.ac.be/~fsafadi/Gemine2012CIG.pdf)
 * [Automatically Generating Game Tactics through Evolutionary Learning (Ponsen, et all)](https://www.aaai.org/ojs/index.php/aimagazine/article/viewFile/1894/1792)
 * [Learning Continuous Action Models  in a Real-Time Strategy Environment (Molineaux, Aha, Moore)](http://www.cs.ucf.edu/~gitars/cap6671-2012/Papers/molineauxflairs2008.pdf)
+* [Adaptivity Challenges in Games and Simulations: a Survey (Lopes, Bidarra)](https://graphics.tudelft.nl/~rafa/myPapers/bidarra.TCIAIG.2011a.pdf)
+[AN EVOLUTIONARY ALGORITHM APPROACH FOR A REAL TIME STRATEGY GAME ( Pereira, et all)](http://sbgames.org/sbgames2012/proceedings/papers/computacao/comp-full_08.pdf)
