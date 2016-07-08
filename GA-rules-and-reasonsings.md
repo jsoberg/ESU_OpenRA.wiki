@@ -20,4 +20,9 @@ Findings/responses:
 
    -- All GA's with no results will be assigned a punitive value of 800
 
+Ideas to Consider:
+-- We need to value solutions that provide consistently good outcomes.  Solutions that vary wildly in fitness are almost useless.  Incorporate consistency into the fitness computation for a chromosome...or even an individual gene.  The consistency factor should become increasingly important with each generation.  
+-- Create a lookup table for chromosome or gene fitness.  Award bonus points when it is part of a good solution and subtract a penalty when it is part of a bad solution.  If done, at the gene level, this may quickly tell us which set of genes contribute to a good, consistent solution.
+-- We can possibly eliminate genes from consideration by perturbing the value of one and determining the extent to which it impacts fitness.  If a small perturbation causes a large change in fitness, that tells us the original value is fairly important.
+-- Instead of playing against the Hacky AI, play chromosomes against each other.  For a two players game, a single game will yield two fitness values.  We could eventually try a larger number of players, but validate the idea on two player games first.
 
