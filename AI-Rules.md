@@ -38,6 +38,10 @@ The following is a set of possible tactical and strategic rules for the AI to be
         *When rate of income is below X (suggests ore field have been depleted)
 1. Units/buildings to sell if immediate resources are necessary. 
     - Sell defensive structure if not used for XXXX ticks
+1. Impact of environment (maps)
+     - Small maps favor a rush with cheaper offensive units early on (Soldier's Rush)
+     - Large maps favor slower-paced games.  Favors offense with more technologically advanced units later (Knight's Rush)
+     - Turtling is a strategy to defense against a Soldier's Rush and can enable an eventual Knight's Rush
 
 #### Defense ####
 1. Amount of units to leave near base for static defense.
