@@ -43,6 +43,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
      - Large maps favor slower-paced games.  Favors offense with more technologically advanced units later (Knight's Rush)
      - Turtling is a strategy to defense against a Soldier's Rush and can enable an eventual Knight's Rush
      - One paper claimed that maps are "unbalanced"; that is, some starting locations are superior to others.
+     - Environment assessment could prove to be a great asset, both for offense and defense. If we build our base with only one real entrance/exit (e.g a peninsula), we are fairly well defended from soldier units without having to spend any resources.
 
 #### Defense ####
 1. Amount of units to leave near base for static defense.
