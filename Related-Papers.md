@@ -7,3 +7,4 @@ This page will hold previously published papers relating to the Open RA research
 * [Learning Continuous Action Models  in a Real-Time Strategy Environment (Molineaux, Aha, Moore)](http://www.cs.ucf.edu/~gitars/cap6671-2012/Papers/molineauxflairs2008.pdf)
 * [Adaptivity Challenges in Games and Simulations: a Survey (Lopes, Bidarra)](https://graphics.tudelft.nl/~rafa/myPapers/bidarra.TCIAIG.2011a.pdf)
 [An Evolutionary Algorithm Approach for a Real Time Strategy Game ( Pereira, et all)](http://sbgames.org/sbgames2012/proceedings/papers/computacao/comp-full_08.pdf)
+* [Building Placement Optimization in Real-Time Strategy Games (Barriga, Stanescu, Buro)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026)
