@@ -50,6 +50,7 @@ The following is a set of possible tactical and strategic rules for the AI to be
      - Do we pull these if the attack is X% successful to provide mop-up?
      - Artillery is essential for base defense.  Also useful for providing cover to harvesters in ore fields.
 1. Amount of time/ resources to spend on defensive buildings (tesla coil, flame tower, etc.)
+1. Whether or not/ how much to spend on wall defenses - Currently, the HackyAI can't place concrete walls, but they prove to be very useful for defending your base and are cheap. 
 
 #### Offense ####
 1. Squad size.
