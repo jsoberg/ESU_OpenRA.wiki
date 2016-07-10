@@ -4,6 +4,17 @@ The following is a set of possible tactical and strategic rules for the AI to be
 
 - [Observations of Hacky AI behavior](https://github.com/jsoberg/ESU_OpenRA/wiki/Observations-of-Hacky-AI-behavior)
 
+#Difficulty Legend#
+In an attempt to try and project how difficult each rule will be to implement, we're going to mark each rule with one of three difficulties:
+- ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png)
+    - Fairly simple to implement; code to do this already exists, or would be trivial to write.
+- ![medium](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/medium.png)
+    - More difficult to implement, but not impossible.
+- ![hard](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/hard.png)
+    - Much time and thought must be put into implementing.
+
+Note: these are just projected difficulties based on the current code/ our thoughts. Once we start actually trying to implement each rule, these could prove to be off.
+
 #Possible Rules#
 ## Strategic ##
 ### Static ###
