@@ -34,9 +34,11 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - Alternate approach:  Why not just use defenses as a buffer?  I've found artillery to be excellent for this purpose as it can hit incoming forces well before they get close enough to take out buildings.
 1. Spread out locations of power plants.
     - This will make sure that if the base is attacked/ nuked, not all power will be lost at once.
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - In line with the tunable power plant rule below. Shouldn't be too difficult to say "find a location for new power plant that is x distance away from other power plants".
 
 ### Tunable ###
 1.  Build a new power plant if power drops below XX
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Self explanatory and already implemented.
 1.  Observations that deal with mobile forces should timeout or fade over time; observations about fixed structures need not time out (unless those structures are destroyed)
 
 #### Misc ####
