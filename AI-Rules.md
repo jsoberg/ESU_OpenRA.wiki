@@ -48,6 +48,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
 1. Amount of money to hold.
     - If funds decrease to $XXXX, automatically buy a unit/building.
         - ex. Harvesters/ Ore refineries can always be produced.
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Self explanatory, we just need to decide what units to build at what times.
 1. Variables for base expansion.
     - When to build another construction yard.
         *When rate of income is below X (suggests ore field have been depleted)
