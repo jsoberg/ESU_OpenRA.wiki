@@ -67,6 +67,8 @@ Note: these are just projected difficulties based on the current code/ our thoug
      - Artillery is essential for base defense.  Also useful for providing cover to harvesters in ore fields.
 1. Amount of time/ resources to spend on defensive buildings (tesla coil, flame tower, etc.)
 1. Whether or not/ how much to spend on wall defenses - Currently, the HackyAI can't place concrete walls, but they prove to be very useful for defending your base and are cheap. 
+1. Defensive building placement
+    - Should defensive building be placed so that they have no overlap, some overlap, majority overlap, etc. Scattering defensive buildings with no overlap, and placing defensive buildings with no real strategy could end up making them effectively worthless [(Barriga et al.)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026). 
 
 #### Offense ####
 1. Squad size.
