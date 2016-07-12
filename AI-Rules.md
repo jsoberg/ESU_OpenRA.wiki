@@ -102,6 +102,9 @@ Note: these are just projected difficulties based on the current code/ our thoug
 1. When attacking the enemy base, the Construction Yard should be the main priority
 1. Invest a few extra $$ in stealth, as its far more survivable.  A stealth pillbox is much better than a regular pillbox, even though it costs more.
 1.  If possible, avoid ore fields where harvesters have been killed.
+1. Send units to kill long range units that are bombarding your base
+    - The HackyAi is very stupid in this way; many times I've seen the enemy AI send over a long range unit that bombards the defending AI's base, with no attempt from the defending AI to take the long range unit down. Visual example (yellow is enemy, blue is defending; units are readily available that can take down the long range launcher, but still nothing is done):
+    - ![](http://i.imgur.com/murmPdF.png)
 
 
 ### Tunable ###
