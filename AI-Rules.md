@@ -52,6 +52,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
 1. Variables for base expansion.
     - When to build another construction yard.
         *When rate of income is below X (suggests ore field have been depleted)
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - This is just a matter of knowing when to expand and sending out a new construction yard.
 1. Units/buildings to sell if immediate resources are necessary. 
     - Sell defensive structure if not used for XXXX ticks
 1. Impact of environment (maps)
@@ -66,6 +67,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
      - Do we pull these if the attack is X% successful to provide mop-up?
      - Artillery is essential for base defense.  Also useful for providing cover to harvesters in ore fields.
 1. Amount of time/ resources to spend on defensive buildings (tesla coil, flame tower, etc.)
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of deciding upon a proportion of resources to spend on static defense.
 1. Whether or not/ how much to spend on wall defenses - Currently, the HackyAI can't place concrete walls, but they prove to be very useful for defending your base and are cheap. 
 1. Defensive building placement
     - Should defensive building be placed so that they have no overlap, some overlap, majority overlap, etc. Scattering defensive buildings with no overlap, and placing defensive buildings with no real strategy could end up making them effectively worthless [(Barriga et al.)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026). 
@@ -94,6 +96,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
 ### Static ###
 1. Always protect the construction yard.
     - If there is only one construction yard and it is under attack, put all forces on defending it.
+    - - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - If we get the callback that the construction yard has been damaged, call all troops to the yard and start defensive maneuvers.
 1. Make destroying harvesters/ refineries a priority.
     - Destroying the enemy's economy will often lead to victory.
 1. When attacking the enemy base, the Construction Yard should be the main priority
@@ -110,3 +113,4 @@ Note: these are just projected difficulties based on the current code/ our thoug
      - How many squads/units before an attack.
      - Possibly ties in with the "Enemy Assessment" strategic rule from above.
 1. Collect stats on weapons that are most effective in the current scenario (max kill; min death, cost).  Build more of those.
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - This will just be a matter of keeping track of the kill cost made by each unit type. This rule could be tuned to the effect of how much we reference this data when creating units.
