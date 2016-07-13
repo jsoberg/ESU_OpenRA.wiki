@@ -62,6 +62,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
      - Turtling is a strategy to defense against a Soldier's Rush and can enable an eventual Knight's Rush
      - One paper claimed that maps are "unbalanced"; that is, some starting locations are superior to others.
      - Environment assessment could prove to be a great asset, both for offense and defense. If we build our base with only one real entrance/exit (e.g a peninsula), we are fairly well defended from soldier units without having to spend any resources.
+    - ![hard](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/hard.png) - While this seems like it might be one of the most useful rules, all of the options that have to be considered when assessing the environment indicate that this will be fairly difficult to implement, and take some time.
 
 #### Defense ####
 1. Amount of units to leave near base for static defense.
