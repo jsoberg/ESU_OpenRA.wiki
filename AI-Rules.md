@@ -101,6 +101,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - If we get the callback that the construction yard has been damaged, call all troops to the yard and start defensive maneuvers.
 1. Make destroying harvesters/ refineries a priority.
     - Destroying the enemy's economy will often lead to victory.
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - When launching an attack, make destroying harvesters and the command center the most priotized units to target at any given time.
 1. When attacking the enemy base, the Construction Yard should be the main priority
 1. Invest a few extra $$ in stealth, as its far more survivable.  A stealth pillbox is much better than a regular pillbox, even though it costs more.
 1.  If possible, avoid ore fields where harvesters have been killed.
