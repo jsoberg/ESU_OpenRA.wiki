@@ -26,9 +26,10 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Agreed ^. This should be fairly trivial to implement. It's basically a matter of finding the nearest resources, and finding the closest location to those resources to place the refinery.
 1. Repair damaged items whenever feasible
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - This is simply a matter of saying "this unit is at x% health, return to service depot/heal". However, we can add other factors to this so that we aren't running away from every attack, i.e maybe we don't care about repairs until we have a certain number of losses from an attack, which may increse the difficulty of implementing this a bit.
-1. Try to assume where the opponent will be.
+1. Try to assume where the opponent will be (scout).
     - It is easy to assume that the player will lie somewhere along the edge of the map, more than likely directly across from where the player is. Scouting these areas first will hopefully save time and allow a strategy against the opponent to be built earlier.
     -Consider X scouts build, send in 360/x angle directions towards edge of map, should uncover resources and enemies. If they reach destination, then head to destination of next scout on clockwise order 
+    - ![hard](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/hard.png) - Generally it seems that scouting will be fairly difficult to implement when considered to be a part of general enemy assessment. We want to be able to scout an opponent's base, and from that information build a strategy around that scout assessment.
 1. Use less important buildings as a buffer.
     - If unnecessary or duplicate buildings are built, they should be placed on the outskirts of the base in order to act as a buffer against an attack. This will give the AI more time to defend the important buildings (Construction Yard, Ore Refineries, Power Plants) in the middle.
     - Alternate approach:  Why not just use defenses as a buffer?  I've found artillery to be excellent for this purpose as it can hit incoming forces well before they get close enough to take out buildings.
