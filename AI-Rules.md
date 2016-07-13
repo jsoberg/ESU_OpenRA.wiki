@@ -115,6 +115,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - Amount of damage to be inflicted before we should retreat to heal, etc.
     - Ratio of enemy to attacking force.  Retreat when sufficiently outnumbered and more than TBD distant from goal
     - Do not retreat if attacking the main goal
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - retreat after X members of squad killed, x damaged inflicted, etc. 
 1. When to attack.
      - How many squads/units before an attack.
      - Possibly ties in with the "Enemy Assessment" strategic rule from above.
