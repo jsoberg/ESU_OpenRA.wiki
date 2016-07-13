@@ -45,6 +45,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
 1. Enemy assessment.
     - Number of scouts to use to explore, how quickly to begin scouting, etc.
         - Note: Dogs are cited as being one of the best scouting units [(github.com)](https://github.com/OpenRA/OpenRA/wiki/The-New-Players-Guide-to-OpenRA). While they are relatively weak defensively, they are quick and cheap to build.
+    - ![medium](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/medium.png) - This is going to end up being a lot more than just scouting; We're going to have to build strategies based on the enemy units that are being built, what we know about, etc. While it may not be extremely difficult, it's going to take some thought.
 1. Amount of money to hold.
     - If funds decrease to $XXXX, automatically buy a unit/building.
         - ex. Harvesters/ Ore refineries can always be produced.
