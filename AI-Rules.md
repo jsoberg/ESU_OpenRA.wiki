@@ -38,7 +38,9 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - In line with the tunable power plant rule below. Shouldn't be too difficult to say "find a location for new power plant that is x distance away from other power plants".
 
 ### Tunable ###
-1.  Build a new power plant if power drops below XX
+1. **Name**: BuildPowerPlantIfBelowMinimumExcessPower
+    - **Description**: Build a new power plant if power drops below XX power.
+    - **Gene Values**: 0 to 500, increments of 50.
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Self explanatory and already implemented.
 1.  Observations that deal with mobile forces should timeout or fade over time; observations about fixed structures need not time out (unless those structures are destroyed)
 
