@@ -20,7 +20,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
 ### Static ###
 1. Never have an empty build queue.
 1. As long as Ore refineries exist, Harvesters should never be idle.
-1. Ore refineries should be placed as close to resources as possible.
+1. ~~Ore refineries should be placed as close to resources as possible.~~
     - Question: In order for optimal resource placement initially, the MCV will have to search a bit for resources, since they are often not always at the exact spot where the MCV is placed. Should we use the MCV to search for the closest resources before building the initial command center, wasting precious time but giving us more optimal resource gathering?
     - Question Response:  My own observation is that there is usually an ore field very close to where the MCV is placed when the game starts.  Since the MCV is slow, moving it just wastes time that could be used for building up infrastructure.  Fast, low cost actors (scouts) should be used to locate other ore fields.  Dogs are great for this purpose (cheap, fast and lethal to infantry).
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Agreed ^. This should be fairly trivial to implement. It's basically a matter of finding the nearest resources, and finding the closest location to those resources to place the refinery.
