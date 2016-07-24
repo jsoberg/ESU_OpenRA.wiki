@@ -1,5 +1,7 @@
 The following is a set of possible tactical and strategic rules for the AI to be built.
 
+To view rules that are being implemented or have already been built, see [Concrete AI Rules](https://github.com/jsoberg/ESU_OpenRA/wiki/Concrete-AI-Rules)
+
 - [Possible resources for building rules.](https://github.com/jsoberg/ESU_OpenRA/wiki/Online-Resources-for-Strategy-and-Tactics)
 
 - [Observations of Hacky AI behavior](https://github.com/jsoberg/ESU_OpenRA/wiki/Observations-of-Hacky-AI-behavior)
