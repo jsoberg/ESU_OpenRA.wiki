@@ -1,0 +1,1 @@
+This page gives defined rules that are either being implemented or have been implemented already, appearing in the order which they have been built. These are obtained from the main [AI Rules](https://github.com/jsoberg/ESU_OpenRA/wiki/AI-Rules) page.
