@@ -78,6 +78,12 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - Should defensive building be placed so that they have no overlap, some overlap, majority overlap, etc. Scattering defensive buildings with no overlap, and placing defensive buildings with no real strategy could end up making them effectively worthless [(Barriga et al.)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026). 
 
 #### Offense ####
+1. **Name**: BuildOffensiveUnitProductionStructures
+    - **Description**: Once we have enough power/ economy, we should begin to build offensive unit production buildings so that we can start to build units.
+    - **Gene Values**: **TBD**: 
+        - Simplest, 1 and 2: 1 to produce a Barracks first, and 2 to produce an War Factory first? (first available structures)
+        - More advanced: Have separate parameters for each unit production structure (1-100), and use these to design a roulette-wheel to choose what production building to build when the chance arises.
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png)
 1. Squad size.
 1. Squad composition.
     - ex. Random units in squad, long range with infantry, etc.
