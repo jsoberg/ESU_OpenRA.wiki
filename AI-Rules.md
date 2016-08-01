@@ -47,6 +47,19 @@ Note: these are just projected difficulties based on the current code/ our thoug
 1.  Observations that deal with mobile forces should timeout or fade over time; observations about fixed structures need not time out (unless those structures are destroyed)
 
 #### Misc ####
+1. **Name**: ShouldProduceScoutBeforeRefinery
+    - **Description**: Determines whether we should build a scout before we build our first ore refinery (since we immediately have enough resources to build a barracks/kennel and a scout).
+        - Pros to building refinery first:
+            - Immediately begin farming resources to further our economy.
+        - Cons to building refinery first:
+            - Refineries, compared to barracks/kennels, take a relatively long time to build, so scouting is pushed back a bit.
+        - Pros to building scout first:
+            - Scout leaves the base quicker, and can build the strategic world view earlier in the game.
+            - In the case of small maps, the scout may reach the enemy base and be unopposed, meaning it could destroy harvesters (fairly crippling in the early game).
+        - Cons to building scout first:
+            - Loss in initial resource gathering.
+    - **Gene Values**: 0 (scout first) and 1 (refinery first)
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - A simple check after we build our first power plant for what to build next.
 1. Enemy assessment.
     - Number of scouts to use to explore, how quickly to begin scouting, etc.
         - Note: Dogs are cited as being one of the best scouting units [(github.com)](https://github.com/OpenRA/OpenRA/wiki/The-New-Players-Guide-to-OpenRA). While they are relatively weak defensively, they are quick and cheap to build.
