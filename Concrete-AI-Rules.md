@@ -9,6 +9,6 @@ This page gives defined rules that are either being implemented or have been imp
 1. **Name**: ShouldProduceScoutBeforeRefinery
     - **In-Game Variable**: ShouldProduceScoutBeforeRefinery
     - **Description**: Determines whether we should build a scout before we build our first ore refinery (since we immediately have enough resources to build a barracks/kennel and a scout).
-    - **Gene Values**: 0 (scout first) and 1 (refinery first)
+    - **Gene Values**: 0 (refinery first) and 1 (scout first)
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - A simple check after we build our first power plant for what to build next.
 
