@@ -141,6 +141,11 @@ Note: these are just projected difficulties based on the current code/ our thoug
 
 
 ### Tunable ###
+1. **Name**: MinimalAttackForceSize
+    - **In-Game Variable**: MinimalAttackForceSize
+    - **Description**: Determines the minimum attack force size before we launch an attack, before factoring in the enemy's current strategic state.
+    - **Gene Values**: TBD, could be a ratio of our attack size to known enemy units, but most likely a static number (1-20 units?).
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Simple check before we launch an attack.
 1. When a squad should retreat.
     - Amount of damage to be inflicted before we should retreat to heal, etc.
     - Ratio of enemy to attacking force.  Retreat when sufficiently outnumbered and more than TBD distant from goal
