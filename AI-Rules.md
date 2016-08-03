@@ -83,11 +83,14 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - ![hard](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/hard.png) - While this seems like it might be one of the most useful rules, all of the options that have to be considered when assessing the environment indicate that this will be fairly difficult to implement, and take some time.
 
 #### Defense ####
+1. **Name**: PercentageOfResourcesToSpendOnDefensiveBuildings
+    - **In-Game Variable**: PercentageOfResourcesToSpendOnDefensiveBuildings
+    - **Description**: Determines the percentage of resources to spend on defensive buildings when producing buildings.
+    - **Gene Values**: TBD, 0-50% possibly?
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of deciding upon a proportion of resources to spend on static defense.
 1. Amount of units to leave near base for static defense.
      - Do we pull these if the attack is X% successful to provide mop-up?
      - Artillery is essential for base defense.  Also useful for providing cover to harvesters in ore fields.
-1. Amount of time/ resources to spend on defensive buildings (tesla coil, flame tower, etc.)
-    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of deciding upon a proportion of resources to spend on static defense.
 1. Whether or not/ how much to spend on wall defenses - Currently, the HackyAI can't place concrete walls, but they prove to be very useful for defending your base and are cheap. 
 1. Defensive building placement
     - Should defensive building be placed so that they have no overlap, some overlap, majority overlap, etc. Scattering defensive buildings with no overlap, and placing defensive buildings with no real strategy could end up making them effectively worthless [(Barriga et al.)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026). 
