@@ -47,7 +47,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
 1.  Observations that deal with mobile forces should timeout or fade over time; observations about fixed structures need not time out (unless those structures are destroyed)
 
 #### Misc ####
-1. **Name**:  ~~ShouldProduceScoutBeforeRefinery ~~
+1. **Name**:  ~~ShouldProduceScoutBeforeRefinery~~
     - **Description**: Determines whether we should build a scout before we build our first ore refinery (since we immediately have enough resources to build a barracks/kennel and a scout).
         - Pros to building refinery first:
             - Immediately begin farming resources to further our economy.
