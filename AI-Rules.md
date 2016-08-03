@@ -99,9 +99,12 @@ Note: these are just projected difficulties based on the current code/ our thoug
 1. Whether or not/ how much to spend on wall defenses - Currently, the HackyAI can't place concrete walls, but they prove to be very useful for defending your base and are cheap.  
 
 #### Offense ####
+1. **Name**: SquadComposition
+	- **In-Game Variable**: SquadComposition
+	- **Description**: Determines (somewhat) what our offensive squads should be composed of, at least until we have a better indication of world state.
+	- **Gene Values**: TBD, perhaps; 0- completely random, 1- mostly infantry, 2- mostly vehicles, 3- mostly air, 4- equal distribution
+	- ![medium](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/medium.png) - Not too difficult, we would just need to check the distribution and find a good medium between our strategic state and this determined rule.
 1. Squad size.
-1. Squad composition.
-    - ex. Random units in squad, long range with infantry, etc.
 1. Kill box (lure enemy defenders into kill heavy kill zone)
 1. Multi forked attacks
 1. Attack when enemy attacks
