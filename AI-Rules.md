@@ -47,7 +47,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
 1.  Observations that deal with mobile forces should timeout or fade over time; observations about fixed structures need not time out (unless those structures are destroyed)
 
 #### Misc ####
-1. **Name**: ShouldProduceScoutBeforeRefinery
+1. **Name**:  ~~ShouldProduceScoutBeforeRefinery ~~
     - **Description**: Determines whether we should build a scout before we build our first ore refinery (since we immediately have enough resources to build a barracks/kennel and a scout).
         - Pros to building refinery first:
             - Immediately begin farming resources to further our economy.
@@ -99,12 +99,6 @@ Note: these are just projected difficulties based on the current code/ our thoug
 1. Whether or not/ how much to spend on wall defenses - Currently, the HackyAI can't place concrete walls, but they prove to be very useful for defending your base and are cheap.  
 
 #### Offense ####
-1. **Name**: BuildOffensiveUnitProductionStructures
-    - **Description**: Once we have enough power/ economy, we should begin to build offensive unit production buildings so that we can start to build units.
-    - **Gene Values**: **TBD**: 
-        - Simplest, 1 and 2: 1 to produce a Barracks first, and 2 to produce an War Factory first? (first available structures)
-        - More advanced: Have separate parameters for each unit production structure (1-100), and use these to design a roulette-wheel to choose what production building to build when the chance arises.
-    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png)
 1. Squad size.
 1. Squad composition.
     - ex. Random units in squad, long range with infantry, etc.
