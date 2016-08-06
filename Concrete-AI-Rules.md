@@ -12,3 +12,14 @@ This page gives defined rules that are either being implemented or have been imp
     - **Gene Values**: 0 (refinery first) and 1 (scout first)
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - A simple check after we build our first power plant for what to build next.
 
+1. **Name**: PercentageOfResourcesToSpendOnDefensiveBuildings
+    - **In-Game Variable**: PercentageOfResourcesToSpendOnDefensiveBuildings
+    - **Description**: Determines the percentage of resources to spend on defensive buildings when producing buildings.
+    - **Gene Values**: TBD, 0-50% possibly?
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of deciding upon a proportion of resources to spend on static defense.
+	
+1. **Name**: DefensiveBuildingPlacement
+    - **In-Game Variable**: DefensiveBuildingPlacement
+    - **Description**: Determines where we should place defensive buildings.
+    - **Gene Values**: TBD; 0- Closest to construction yard, 1- Outside base perimeter, 2 - Distributed among the "most important" structures (refineries, the construction yard, etc.)
+        - Should defensive building be placed so that they have no overlap, some overlap, majority overlap, etc. Scattering defensive buildings with no overlap, and placing defensive buildings with no real strategy could end up making them effectively worthless [(Barriga et al.)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026).
