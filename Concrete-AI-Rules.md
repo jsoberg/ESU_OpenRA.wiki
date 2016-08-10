@@ -12,7 +12,7 @@ This page gives defined rules that are either being implemented or have been imp
     - **Gene Values**: 0 (refinery first) and 1 (scout first)
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - A simple check after we build our first power plant for what to build next.
 
-1. **Name**: PercentageOfResourcesToSpendOnDefensiveBuildings
+1. **Name**: ~~PercentageOfResourcesToSpendOnDefensiveBuildings~~
     - **In-Game Variable**: PercentageOfResourcesToSpendOnDefensiveBuildings
     - **Description**: Determines the percentage of resources to spend on defensive buildings when producing buildings.
     - **Gene Values**: TBD, 0-50% possibly?
