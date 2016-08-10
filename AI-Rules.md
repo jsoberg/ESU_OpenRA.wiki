@@ -83,7 +83,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - ![hard](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/hard.png) - While this seems like it might be one of the most useful rules, all of the options that have to be considered when assessing the environment indicate that this will be fairly difficult to implement, and take some time.
 
 #### Defense ####
-1. **Name**: PercentageOfResourcesToSpendOnDefensiveBuildings
+1. **Name**: ~~PercentageOfResourcesToSpendOnDefensiveBuildings~~
     - **In-Game Variable**: PercentageOfResourcesToSpendOnDefensiveBuildings
     - **Description**: Determines the percentage of resources to spend on defensive buildings when producing buildings.
     - **Gene Values**: TBD, 0-50% possibly?
