@@ -18,8 +18,8 @@ This page gives defined rules that are either being implemented or have been imp
     - **Gene Values**: TBD, 0-50% possibly?
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of deciding upon a proportion of resources to spend on static defense.
 	
-1. **Name**: DefensiveBuildingPlacement
+1. **Name**: ~~DefensiveBuildingPlacement~~
     - **In-Game Variable**: DefensiveBuildingPlacement
     - **Description**: Determines where we should place defensive buildings.
-    - **Gene Values**: TBD; 0- Closest to construction yard, 1- Outside base perimeter, 2 - Distributed among the "most important" structures (refineries, the construction yard, etc.)
+    - **Gene Values**: 0- Closest to construction yard, 1 - Distributed among the "most important" structures (refineries, the construction yard, etc.), 2- Random
         - Should defensive building be placed so that they have no overlap, some overlap, majority overlap, etc. Scattering defensive buildings with no overlap, and placing defensive buildings with no real strategy could end up making them effectively worthless [(Barriga et al.)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026).
