@@ -23,3 +23,14 @@ This page gives defined rules that are either being implemented or have been imp
     - **Description**: Determines where we should place defensive buildings.
     - **Gene Values**: 0- Closest to construction yard, 1 - Distributed among the "most important" structures (refineries, the construction yard, etc.), 2- Random
         - Should defensive building be placed so that they have no overlap, some overlap, majority overlap, etc. Scattering defensive buildings with no overlap, and placing defensive buildings with no real strategy could end up making them effectively worthless [(Barriga et al.)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026).
+
+1. **Name**: NumberOfScoutsToProduce
+    - **In-Game Variable**: NumberOfScoutsToProduce
+    - **Description**: Number of scouts to produce to search the map for enemies.
+    - **Gene Values**: 1 to 10
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of producing as many scouts as the GA decides.
+
+1. **Name**: NormalBuildingPlacement
+    - **In-Game Variable**: NormalBuildingPlacement
+    - **Description**: Where to place normal buildings (not Ore Refineries or Defensive buildings).
+    - **Gene Values**: TBD: 0- Farthest from predicted/found enemy locations, 1- Randomly dispersed
