@@ -41,6 +41,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
 
 ### Tunable ###
 1. **Name**: ~~BuildPowerPlantIfBelowMinimumExcessPower~~
+    - **In-Game Variable**: MinimumExcessPower
     - **Description**: Build a new power plant if power drops below XX power.
     - **Gene Values**: 0 to 500, increments of 50.
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Self explanatory and already implemented.
@@ -60,6 +61,11 @@ Note: these are just projected difficulties based on the current code/ our thoug
             - Loss in initial resource gathering.
     - **Gene Values**: 0 (scout first) and 1 (refinery first)
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - A simple check after we build our first power plant for what to build next.
+1. **Name**: NumberOfScoutsToProduce
+    - **In-Game Variable**: NumberOfScoutsToProduce
+    - **Description**: Number of scouts to produce to search the map for enemies.
+    - **Gene Values**: 1 to 10
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of producing as many scouts as the GA decides.
 1. Enemy assessment.
     - Number of scouts to use to explore, how quickly to begin scouting, etc.
         - Note: Dogs are cited as being one of the best scouting units [(github.com)](https://github.com/OpenRA/OpenRA/wiki/The-New-Players-Guide-to-OpenRA). While they are relatively weak defensively, they are quick and cheap to build.
