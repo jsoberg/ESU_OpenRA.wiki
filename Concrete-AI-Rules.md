@@ -24,7 +24,7 @@ This page gives defined rules that are either being implemented or have been imp
     - **Gene Values**: 0- Closest to construction yard, 1 - Distributed among the "most important" structures (refineries, the construction yard, etc.), 2- Random
         - Should defensive building be placed so that they have no overlap, some overlap, majority overlap, etc. Scattering defensive buildings with no overlap, and placing defensive buildings with no real strategy could end up making them effectively worthless [(Barriga et al.)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026).
 
-1. **Name**: NumberOfScoutsToProduce
+1. **Name**: ~~NumberOfScoutsToProduce~~
     - **In-Game Variable**: NumberOfScoutsToProduce
     - **Description**: Number of scouts to produce to search the map for enemies.
     - **Gene Values**: 1 to 10
