@@ -98,7 +98,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - **Description**: Determines the percentage of resources to spend on defensive buildings when producing buildings.
     - **Gene Values**: TBD, 0-50% possibly?
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of deciding upon a proportion of resources to spend on static defense.
-1. **Name**: DefensiveBuildingPlacement
+1. **Name**: ~~DefensiveBuildingPlacement~~
     - **In-Game Variable**: DefensiveBuildingPlacement
     - **Description**: Determines where we should place defensive buildings.
     - **Gene Values**: TBD; 0- Closest to construction yard, 1- Outside base perimeter, 2 - Distributed among the "most important" structures (refineries, the construction yard, etc.)
