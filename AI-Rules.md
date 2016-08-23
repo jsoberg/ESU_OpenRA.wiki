@@ -61,12 +61,12 @@ Note: these are just projected difficulties based on the current code/ our thoug
             - Loss in initial resource gathering.
     - **Gene Values**: 0 (scout first) and 1 (refinery first)
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - A simple check after we build our first power plant for what to build next.
-1. **Name**: NumberOfScoutsToProduce
+1. **Name**: ~~NumberOfScoutsToProduce~~
     - **In-Game Variable**: NumberOfScoutsToProduce
     - **Description**: Number of scouts to produce to search the map for enemies.
     - **Gene Values**: 1 to 10
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of producing as many scouts as the GA decides.
-1. **Name**: NormalBuildingPlacement
+1. **Name**: ~~NormalBuildingPlacement~~
     - **In-Game Variable**: NormalBuildingPlacement
     - **Description**: Where to place normal buildings (not Ore Refineries or Defensive buildings).
     - **Gene Values**: TBD: 0- Farthest from predicted/found enemy locations, 1- Randomly dispersed
