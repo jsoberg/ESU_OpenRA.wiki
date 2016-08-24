@@ -34,3 +34,8 @@ This page gives defined rules that are either being implemented or have been imp
     - **In-Game Variable**: NormalBuildingPlacement
     - **Description**: Where to place normal buildings (not Ore Refineries or Defensive buildings).
     - **Gene Values**: TBD: 0- Farthest from predicted/found enemy locations, 1- Randomly dispersed
+
+1. **Name**: PercentageOfUnitsKeptForDefense
+    - **In-Game Variable**: PercentageOfUnitsKeptForDefense
+    - **Description**: Determines the percentage of units to keep as a base defense (unused for attacks)
+    - **Gene Values**: 0 - 50% (percentage of units to keep at base)
