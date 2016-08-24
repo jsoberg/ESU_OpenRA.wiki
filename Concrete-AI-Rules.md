@@ -30,7 +30,7 @@ This page gives defined rules that are either being implemented or have been imp
     - **Gene Values**: 1 to 10
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Just a matter of producing as many scouts as the GA decides.
 
-1. **Name**: NormalBuildingPlacement
+1. **Name**: ~~NormalBuildingPlacement~~
     - **In-Game Variable**: NormalBuildingPlacement
     - **Description**: Where to place normal buildings (not Ore Refineries or Defensive buildings).
     - **Gene Values**: TBD: 0- Farthest from predicted/found enemy locations, 1- Randomly dispersed
