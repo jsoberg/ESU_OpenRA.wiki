@@ -70,14 +70,15 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - **In-Game Variable**: NormalBuildingPlacement
     - **Description**: Where to place normal buildings (not Ore Refineries or Defensive buildings).
     - **Gene Values**: TBD: 0- Farthest from predicted/found enemy locations, 1- Randomly dispersed
+1. **Name**: AmountOfResourcesToHaveBeforeNextProduction
+    - **In-Game Variable**: AmountOfResourcesToHaveBeforeNextProduction
+    - **Description**: Amount of resources to have before we execute the next production (unit or building).
+    - **Gene Values**: TBD: 0 (build whenever we want) - 500 (have 500 resources on hand before we execute the next build order).
+    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Self explanatory, we just need to check available resources before we decide to build next.
 1. Enemy assessment.
     - Number of scouts to use to explore, how quickly to begin scouting, etc.
         - Note: Dogs are cited as being one of the best scouting units [(github.com)](https://github.com/OpenRA/OpenRA/wiki/The-New-Players-Guide-to-OpenRA). While they are relatively weak defensively, they are quick and cheap to build.
     - ![medium](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/medium.png) - This is going to end up being a lot more than just scouting; We're going to have to build strategies based on the enemy units that are being built, what we know about, etc. While it may not be extremely difficult, it's going to take some thought.
-1. Amount of money to hold.
-    - If funds decrease to $XXXX, automatically buy a unit/building.
-        - ex. Harvesters/ Ore refineries can always be produced.
-    - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Self explanatory, we just need to decide what units to build at what times.
 1. Variables for base expansion.
     - When to build another construction yard.
         *When rate of income is below X (suggests ore field have been depleted)
