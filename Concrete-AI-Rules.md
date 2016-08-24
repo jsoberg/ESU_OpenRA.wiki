@@ -35,13 +35,13 @@ This page gives defined rules that are either being implemented or have been imp
     - **Description**: Where to place normal buildings (not Ore Refineries or Defensive buildings).
     - **Gene Values**: TBD: 0- Farthest from predicted/found enemy locations, 1- Randomly dispersed
 
-1. **Name**: AmountOfResourcesToHaveBeforeNextProduction
+1. **Name**: ~~AmountOfResourcesToHaveBeforeNextProduction~~
     - **In-Game Variable**: AmountOfResourcesToHaveBeforeNextProduction
     - **Description**: Amount of resources to have before we execute the next production (unit or building).
     - **Gene Values**: TBD: 0 (build whenever we want) - 500 (have 500 resources on hand before we execute the next build order).
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Self explanatory, we just need to check available resources before we decide to build next.
 
-1. **Name**: PercentageOfUnitsKeptForDefense
+1. **Name**: ~~PercentageOfUnitsKeptForDefense~~
     - **In-Game Variable**: PercentageOfUnitsKeptForDefense
     - **Description**: Determines the percentage of units to keep as a base defense (unused for attacks)
     - **Gene Values**: 0 - 50% (percentage of units to keep at base)
