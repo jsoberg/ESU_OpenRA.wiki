@@ -12,3 +12,6 @@ MYSQL db  can be accessed by mensoid79.ddns.net:13306
 DB:mydb
 user:OpenRaReader
 pass:!OpenRaReader1
+
+Status updates can be accessed by web page at:
+[OpenRa_Server](http://mensoid79.ddns.net:10080)
