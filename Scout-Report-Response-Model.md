@@ -11,9 +11,13 @@ Rough Report/Response Model:
         - Number of units in a given area
         - Number of harvesters/ ore refineries in a given area
         - Any combination of these rules
+            - (#PowerPlants * x1) + (#DefensiveBuildings * x2) + ..., x(1-n) possibly determined by GA (0-1).
+                - If pure "# of X at enemy base" is used, we might want to flip our scale (we don't want to attack with too many defensive/infantry/vehicle units at the base). 
 - Makes recommendation based on previous observation (scale from 0 to 10)
     - 0 - do nothing, 10 - full scale response with all available units
     - The higher the number, the greater the urgency
+    - **Thoughts**: Maybe we make two separate recommendations: one for unit response, and one for urgency
+        - e.g. 3 unit response, 8 urgency. This may be the case where the base is poorly defended, and only a few buildings exists. We may not need too many units, but our urgency might be more so that we attack before the enemy is able to build more. 
 - Recommendation is time stamped (tick).
     - Once a recommendation is decided to be "stale" (hasn't been refreshed/ responded to by a certain # of ticks, which can be decided by the GA), the recommendation is removed
 
