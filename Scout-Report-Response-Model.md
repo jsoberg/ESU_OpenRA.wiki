@@ -7,8 +7,10 @@ Rough Report/Response Model:
     - Scout looks for defining elements of enemy base (can be decided by the GA)
     - Possible defining elements:
         - Number of power plants in a given area
+            - Advanced power plants will have a higher rating (e.g. apowr counts for 2 power)
         - Number of defensive buildings in a given area
         - Number of units in a given area
+            - Units should have weight as well (e.g. 10 rifle infantry vs. 10 v2 rockets)
         - Number of harvesters/ ore refineries in a given area
         - Any combination of these rules
             - (#PowerPlants * x1) + (#DefensiveBuildings * x2) + ..., x(1-n) possibly determined by GA (0-1).
