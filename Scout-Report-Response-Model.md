@@ -18,7 +18,8 @@ Rough Report/Response Model:
     - 0 - do nothing, 10 - full scale response with all available units
     - The higher the number, the greater the urgency
     - **Thoughts**: Maybe we make two separate recommendations: one for unit response, and one for urgency
-        - e.g. 3 unit response, 8 urgency. This may be the case where the base is poorly defended, and only a few buildings exists. We may not need too many units, but our urgency might be more so that we attack before the enemy is able to build more. 
+        - e.g. 3 unit response, 8 urgency. This may be the case where the base is poorly defended, and only a few buildings exists. We may not need too many units, but our urgency might be more so that we attack before the enemy is able to build more.
+        - Visual example: enemy base has 4 power plants and 2 ore refineries, and NO defensive structures or units. Attacking now would critically damage, if not defeat, the enemy; however, a huge force would not be necessary. Do we say "Send every unit we have, right now" (a 10), or do we say "attacking now is critical, but we don't need a large force" (a 3 unit response, 10 urgency response). 
 - Recommendation is time stamped (tick).
     - Once a recommendation is decided to be "stale" (hasn't been refreshed/ responded to by a certain # of ticks, which can be decided by the GA), the recommendation is removed
 
