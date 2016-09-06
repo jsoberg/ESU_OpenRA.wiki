@@ -23,8 +23,9 @@ Rough Report/Response Model:
 
 **Garrison Response Function:**
 - Health of the scout garrison.  The healthier the garrison is, the better its ability to respond to the Scout's request, especially if that request is a high number.  A weak garrison might just ignore even an urgent request.
-- Time since the recommendation was received
 - Number of similar follow-up recommendations (from the same or other scouts)
+    - Receiving the same report will refresh the tick count for said report
+    - # of times received should be counted and used to reinforce whether to follow through with a response.
 - Clustering of scout recommendations (are all the scouts in a given vicinity saying the same thing?)
 - Forces available for response (likely correlated to garrison health)
 - Size/composition of force used in response.
