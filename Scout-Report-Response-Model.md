@@ -29,6 +29,7 @@ Rough Report/Response Model:
         - Report most likely will need to be built from the world state (info gathered from multiple scouts) instead of a single scout.
             - Visibility of scouts is extremely low.
                 - ![](http://i.imgur.com/3kpgRar.png)
+            - Furthermore, the amount of units that a scout can see before death might not be enough to make an educated decision. 
 
 **Garrison Response Function:**
 - Health of the scout garrison.  The healthier the garrison is, the better its ability to respond to the Scout's request, especially if that request is a high number.  A weak garrison might just ignore even an urgent request.
