@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Chromosomes>
+    <?xml version="1.0" encoding="UTF-8"?>
+    <Chromosomes>
 	<Chromosome name="HackAIv1">
 		<Genes Min="1" Max="100" step="1" Count="12">
 			<Gene index="0">
@@ -32,4 +32,4 @@
 			</Gene>
 		</Genes>
 	</Chromosome>
-</Chromosomes>
+    </Chromosomes>
