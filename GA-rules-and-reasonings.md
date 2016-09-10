@@ -28,3 +28,13 @@ Ideas to Consider:
 * Instead of playing against the Hacky AI, play chromosomes against each other.  For a two players game, a single game will yield two fitness values.  We could eventually try a larger number of players, but validate the idea on two player games first.
 * While I understand the motivation to give each chromosome a fair shot, we can't let that significantly bog down the search.  If more than a TBD percentage of chromosomes have been completed and the rest have run over a TBD amount of time, consider terminating them and moving on to the next generation.
 
+9/9/2016
+Adopted an XML format for gene generation, this allows us to have a more refined and useful gene bank. 
+Originally we had 12 genes with a range of 0-100, now we're using 33 genes with variable ranges.The effect:
+
+Old search space: 100^12
+1,000,000,000,000,000,000,000,000
+New Search space:
+5,824,280,218,096,893,952
+
+
