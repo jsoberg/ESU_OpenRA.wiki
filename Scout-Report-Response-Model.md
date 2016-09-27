@@ -18,6 +18,8 @@ Rough Report/Response Model:
                 - Flip could also be decided by GA
 - Makes recommendation based on previous observation (scale from 0 to 10)
     - 0 - do nothing, 10 - full scale response with all available units
+    - Have a "multiplier" attribute (GA decided, 1 to 20, used as .1 to 2), that will suppress or amplify the importance of the objects being reported. 
+        -e.g. With a multiplier of 10 (1), our 3 power plants would give a report of 3 (3 * 1). However, with a multiplier of 20 (2),  our 3 power plants would give a report of 6 (3*2).
     - The higher the number, the greater the urgency
     - Recommendation is time stamped (tick).
     - Once a recommendation is decided to be "stale" (hasn't been refreshed/ responded to by a certain # of ticks, which can be decided by the GA), the recommendation is removed
