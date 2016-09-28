@@ -16,6 +16,7 @@ Rough Report/Response Model:
             - (#PowerPlants * x1) + (#DefensiveBuildings * x2) + ..., x(1-n) possibly determined by GA (0-1).
                 - If pure "# of X at enemy base" is used, we might want to flip our scale (we don't want to attack with too many defensive/infantry/vehicle units at the base)
                 - Flip could also be decided by GA
+
 - Makes recommendation based on previous observation (scale from 0 to 10)
     - 0 - do nothing, 10 - full scale response with all available units
     - Have a "multiplier" attribute (GA decided, 1 to 20, used as .1 to 2), that will suppress or amplify the importance of the objects being reported. 
@@ -24,14 +25,25 @@ Rough Report/Response Model:
     - Recommendation is time stamped (tick).
     - Once a recommendation is decided to be "stale" (hasn't been refreshed/ responded to by a certain # of ticks, which can be decided by the GA), the recommendation is removed
 
-    - **Thoughts**
-        - Maybe we make two separate recommendations: one for unit response, and one for urgency
-            - e.g. 3 unit response, 8 urgency. This may be the case where the base is poorly defended, and only a few buildings exists. We may not need too many units, but our urgency might be more so that we attack before the enemy is able to build more.
-            - Visual example: enemy base has 4 power plants and 2 ore refineries, and NO defensive structures or units. Attacking now would critically damage, if not defeat, the enemy; however, a huge force would not be necessary. Do we say "Send every unit we have, right now" (a 10), or do we say "attacking now is critical, but we don't need a large force" (a 3 unit response, 10 urgency response). 
-        - Report most likely will need to be built from the world state (info gathered from multiple scouts) instead of a single scout.
-            - Visibility of scouts is extremely low.
-                - ![](http://i.imgur.com/3kpgRar.png)
-            - Furthermore, the amount of units that a scout can see before death might not be enough to make an educated decision. 
+- Makes Urgency calculation
+    - Decide how urgent the recommendation is to be responded to.
+        - e.g. 3 unit response, 8 urgency. This may be the case where the base is poorly defended, and only a few buildings exists. We may not need too many units, but our urgency might be more so that we attack before the enemy is able to build more.
+            - Visual example: enemy base has 4 power plants and 2 ore refineries, and NO defensive structures or units. Attacking now would critically damage, if not defeat, the enemy; however, a huge force would not be necessary. Do we say "Send every unit we have, right now" (a 10), or do we say "attacking now is critical, but we don't need a large force" (a 3 unit response, 10 urgency response).
+
+    - Possible defining elements:
+        - (Inverse) number of enemy units/ defensive structures witnessed.
+            - If no enemy units are near when the scout reports, the enemy is more vulnerable at this time.
+        - (Number of enemy buildings) /  (number of enemy units **and** defensive structures) 
+            - Similar to previous rule, except taking into consideration the disparity between the amount of buildings vs the amount of available defense.
+        - Same as response recommendation
+            - Make urgency the same as the response recommendation, to see if that metric is all we need for a reliable result.
+
+- **Thoughts**
+    - Maybe we make two separate recommendations: one for unit response, and one for 
+    - Report most likely will need to be built from the world state (info gathered from multiple scouts) instead of a single scout.
+        - Visibility of scouts is extremely low.
+            - ![](http://i.imgur.com/3kpgRar.png)
+        - Furthermore, the amount of units that a scout can see before death might not be enough to make an educated decision. 
 
 **Garrison Response Function:**
 - Health of the scout garrison.  The healthier the garrison is, the better its ability to respond to the Scout's request, especially if that request is a high number.  A weak garrison might just ignore even an urgent request.
