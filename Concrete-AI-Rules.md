@@ -45,3 +45,19 @@ This page gives defined rules that are either being implemented or have been imp
     - **In-Game Variable**: PercentageOfUnitsKeptForDefense
     - **Description**: Determines the percentage of units to keep as a base defense (unused for attacks)
     - **Gene Values**: 0 - 50% (percentage of units to keep at base)
+
+1. **Name**: ScoutRecommendationEnumAlgorithm
+    - **In-Game Variable**: ScoutRecommendationEnumAlgorithm
+    - **Description**: Determines the algorithm used to calculate response recommendation values for scout reports (power plants, defensive strucures, units, ore refineries, combinatorial).
+    - **Gene Values**: 0-4 (for respective algorithms stated above).
+
+1. **Name**: ScoutRecommendationImportanceMultiplier
+    - **In-Game Variable**: ScoutRecommendationImportanceMultiplier
+    - **Description**: Determines the multiplier used to suppress/enhance the scout report recommendation value (up to 2x).
+    - **Gene Values**: TBD: thinking 1 - 20 (divided by 10 to be a multiplier of .1 to 2).
+
+1. **Name**: ScoutReportUrgencyAlgorithm
+    - **In-Game Variable**: ScoutReportUrgencyAlgorithm
+    - **Description**: Determines the algorithm used to calculate the urgency value associated with a scout report (inverse units and defensive structures, builders / units and defensive structures, same as response recommendation).
+    - **Gene Values**: 0-2 (for respective algorithms stated above).
+    - **Gene Values**: TBD: thinking 1 - 20 (divided by 10 to be a multiplier of .1 to 2).
