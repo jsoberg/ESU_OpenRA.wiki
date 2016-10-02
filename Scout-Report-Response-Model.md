@@ -2,6 +2,22 @@ In order to determine when and where to attack an enemy, we are going to utilize
 
 Rough Report/Response Model:
 
+# New Scout Report Function
+
+- Scout observes enemy base from a certain position
+    - Scout looks at defining enemy elements from its position.
+- Based on these elements, the scout provides two metrics:
+    - **Risk**
+        - Based on the observed enemy defensive structures and units.
+        - Exact information will be provided, so that a strategy can built around the type of risk (anti-air, anti-infantry, etc).
+    - **Reward**
+        - Based on observed infrastructure that has no defense
+        - Power plants, construction yard, ore refineries, etc.
+    - Higher reward with lower risk means an attack should be urgent so that we can take advantage of the enemy's poor state, vice-versa would mean we need a good offense before going through with an attack.
+    
+
+# Old Scout Report Function
+
 **Scout Report Function:**
 - Scout observes enemy base from a certain position
     - Scout looks for defining elements of enemy base (can be decided by the GA)
@@ -45,7 +61,7 @@ Rough Report/Response Model:
             - ![](http://i.imgur.com/3kpgRar.png)
         - Furthermore, the amount of units that a scout can see before death might not be enough to make an educated decision. 
 
-**Garrison Response Function:**
+# Garrison Response Function
 - Health of the scout garrison.  The healthier the garrison is, the better its ability to respond to the Scout's request, especially if that request is a high number.  A weak garrison might just ignore even an urgent request.
 - Number of similar follow-up recommendations (from the same or other scouts)
     - Receiving the same report will refresh the tick count for said report
