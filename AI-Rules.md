@@ -167,18 +167,7 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - This will just be a matter of keeping track of the kill cost made by each unit type. This rule could be tuned to the effect of how much we reference this data when creating units.
 
 ## Scout Report Rules ##
-1. **Name**: ScoutRecommendationEnumAlgorithm
-    - **In-Game Variable**: ScoutRecommendationEnumAlgorithm
-    - **Description**: Determines the algorithm used to calculate response recommendation values for scout reports (power plants, defensive strucures, units, ore refineries, combinatorial).
-    - **Gene Values**: 0-4 (for respective algorithms stated above).
-
 1. **Name**: ScoutRecommendationImportanceMultiplier
     - **In-Game Variable**: ScoutRecommendationImportanceMultiplier
     - **Description**: Determines the multiplier used to suppress/enhance the scout report recommendation value (up to 2x).
-    - **Gene Values**: TBD: thinking 1 - 20 (divided by 10 to be a multiplier of .1 to 2).
-
-1. **Name**: ScoutReportUrgencyAlgorithm
-    - **In-Game Variable**: ScoutReportUrgencyAlgorithm
-    - **Description**: Determines the algorithm used to calculate the urgency value associated with a scout report (inverse units and defensive structures, builders / units and defensive structures, same as response recommendation).
-    - **Gene Values**: 0-2 (for respective algorithms stated above).
     - **Gene Values**: TBD: thinking 1 - 20 (divided by 10 to be a multiplier of .1 to 2).
