@@ -14,7 +14,12 @@ Rough Report/Response Model:
         - Based on observed infrastructure that has no defense
         - Power plants, construction yard, ore refineries, etc.
     - Higher reward with lower risk means an attack should be urgent so that we can take advantage of the enemy's poor state, vice-versa would mean we need a good offense before going through with an attack.
-    
+
+    - **Report Structure**
+        - Reports will be stored in a grid map, that puts each report into a cell which associates it with a given area on the map that it is being reported in. Then, when we begin to look where we should attack, we can get aggregate data on a given area of the map and areas surrounding it.
+
+        - Visual example (actual grid size will be decided later)
+            - ![](http://i.imgur.com/e5lGCcb.png)
 
 # Old Scout Report Function
 
