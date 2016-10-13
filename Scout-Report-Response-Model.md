@@ -60,7 +60,6 @@ Rough Report/Response Model:
             - Make urgency the same as the response recommendation, to see if that metric is all we need for a reliable result.
 
 - **Thoughts**
-    - Maybe we make two separate recommendations: one for unit response, and one for 
     - Report most likely will need to be built from the world state (info gathered from multiple scouts) instead of a single scout.
         - Visibility of scouts is extremely low.
             - ![](http://i.imgur.com/3kpgRar.png)
@@ -74,3 +73,9 @@ Rough Report/Response Model:
 - Clustering of scout recommendations (are all the scouts in a given vicinity saying the same thing?)
 - Forces available for response (likely correlated to garrison health)
 - Size/composition of force used in response.
+- **Defense Lethality Metric**
+    - In order to know how large of a force we can send to a reported location, we need to know how large of a force we need to properly defend our base.
+    - This can be achieved by giving a "lethality" rating to our structures, which we will need to match with various units/ defensive structures.
+        - If our lethality rating cannot be met, we will either have to wait to produce more troops or decrease our attack force in order to leave defense behind.
+    - Possible lethality values:
+        - HP
