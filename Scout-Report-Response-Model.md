@@ -79,3 +79,6 @@ Rough Report/Response Model:
         - If our lethality rating cannot be met, we will either have to wait to produce more troops or decrease our attack force in order to leave defense behind.
     - Possible lethality values:
         - HP
+        - Cost
+        - "Importance" - decided by us/ GA
+        - Combination of these
