@@ -104,10 +104,11 @@ Note: these are just projected difficulties based on the current code/ our thoug
     - **Description**: Determines where we should place defensive buildings.
     - **Gene Values**: TBD; 0- Closest to construction yard, 1- Outside base perimeter, 2 - Distributed among the "most important" structures (refineries, the construction yard, etc.)
         - Should defensive building be placed so that they have no overlap, some overlap, majority overlap, etc. Scattering defensive buildings with no overlap, and placing defensive buildings with no real strategy could end up making them effectively worthless [(Barriga et al.)](https://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9050/9026).
-1. **Name**: ~~PercentageOfUnitsKeptForDefense~~
-    - **In-Game Variable**: PercentageOfUnitsKeptForDefense
-    - **Description**: Determines the percentage of units to keep as a base defense (unused for attacks)
-    - **Gene Values**: 0 - 50% (percentage of units to keep at base)
+1. ~~**Name**: PercentageOfUnitsKeptForDefense~~
+    - ~~**In-Game Variable**: PercentageOfUnitsKeptForDefense~~
+    - ~~**Description**: Determines the percentage of units to keep as a base defense (unused for attacks)~~
+    - ~~**Gene Values**: 0 - 50% (percentage of units to keep at base)~~
+    - Deprecated; This is no longer necessary now that we have the lethality metric.
 1. Whether or not/ how much to spend on wall defenses - Currently, the HackyAI can't place concrete walls, but they prove to be very useful for defending your base and are cheap.  
 
 #### Offense ####
