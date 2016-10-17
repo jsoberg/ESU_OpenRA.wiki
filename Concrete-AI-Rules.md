@@ -41,12 +41,13 @@ This page gives defined rules that are either being implemented or have been imp
     - **Gene Values**: TBD: 0 (build whenever we want) - 500 (have 500 resources on hand before we execute the next build order).
     - ![easy](https://github.com/jsoberg/ESU_OpenRA/blob/master_NoGraphics/wiki_images/easy.png) - Self explanatory, we just need to check available resources before we decide to build next.
 
-1. **Name**: ~~PercentageOfUnitsKeptForDefense~~
-    - **In-Game Variable**: PercentageOfUnitsKeptForDefense
-    - **Description**: Determines the percentage of units to keep as a base defense (unused for attacks)
-    - **Gene Values**: 0 - 50% (percentage of units to keep at base)
+1. ~~**Name**: PercentageOfUnitsKeptForDefense~~
+    - ~~**In-Game Variable**: PercentageOfUnitsKeptForDefense~~
+    - ~~**Description**: Determines the percentage of units to keep as a base defense (unused for attacks)~~
+    - ~~**Gene Values**: 0 - 50% (percentage of units to keep at base)~~
+    - Deprecated; This is no longer necessary now that we have the lethality metric.
 
-1. **Name**: ScoutRecommendationImportanceMultiplier
+1. **Name**: ~~ScoutRecommendationImportanceMultiplier~~
     - **In-Game Variable**: ScoutRecommendationImportanceMultiplier
     - **Description**: Determines the multiplier used to suppress/enhance the scout report recommendation value (up to 2x).
     - **Gene Values**: TBD: thinking 1 - 20 (divided by 10 to be a multiplier of .1 to 2).
