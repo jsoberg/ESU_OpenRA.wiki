@@ -73,6 +73,7 @@ Rough Report/Response Model:
 - Clustering of scout recommendations (are all the scouts in a given vicinity saying the same thing?)
 - Forces available for response (likely correlated to garrison health)
 - Size/composition of force used in response.
+
 - **Defense Lethality Metric**
     - In order to know how large of a force we can send to a reported location, we need to know how large of a force we need to properly defend our base.
     - This can be achieved by giving a "lethality" rating to our structures, which we will need to match with various units/ defensive structures.
@@ -82,3 +83,12 @@ Rough Report/Response Model:
         - Cost
         - "Importance" - decided by us/ GA
         - Combination of these
+
+- **Attack Strength**
+    - Using all of the aforementioned stats/ logic, give a discrete attack strength.
+    - Possible predicted attack strengths:
+        - None : This attack is predicted to have no effect on the enemy. The enemy will definitely defeat this attack.
+        - Low : This attack is predicted to have little to no effect on the enemy. The enemy will likely defeat this attack without much trouble.
+        - Medium : This attack is predicted to have at least some effect on the enemy. Whether or not the enemy will completely defeat the attack or not cannot be determined easily. 
+        - High : This attack is predicted to have a strong effect on the enemy. The enemy will have trouble defeating this attack, unless the landscape of available information changes.
+        - Overwhelming: This attack is predicted to have an overwhelmingly strong effect on the enemy. There is very little chance that the enemy will be able to defeat this attack, even if the landscape changes.
