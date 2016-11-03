@@ -92,3 +92,6 @@ Rough Report/Response Model:
         - Medium : This attack is predicted to have at least some effect on the enemy. Whether or not the enemy will completely defeat the attack or not cannot be determined easily. 
         - High : This attack is predicted to have a strong effect on the enemy. The enemy will have trouble defeating this attack, unless the landscape of available information changes.
         - Overwhelming: This attack is predicted to have an overwhelmingly strong effect on the enemy. There is very little chance that the enemy will be able to defeat this attack, even if the landscape changes.
+
+    - Notes
+        - Low/Medium and possibly None attack strengths may be useful for distraction from a larger attack.
