@@ -88,10 +88,35 @@ Rough Report/Response Model:
     - Using all of the aforementioned stats/ logic, give a discrete attack strength.
     - Possible predicted attack strengths:
         - None : This attack is predicted to have no effect on the enemy. The enemy will definitely defeat this attack.
+            - Examples causing prediction
+                - No or minimum lethality available for attack.
+                - Risk is much higher than available lethality (e.g. 4 to 1).
+                - Scouted enemy defense composition is perfect for available lethality (e.g. enemy has all anti-infantry, and we only currently have infantry).
+                
         - Low : This attack is predicted to have little to no effect on the enemy. The enemy will likely defeat this attack without much trouble.
-        - Medium : This attack is predicted to have at least some effect on the enemy. Whether or not the enemy will completely defeat the attack or not cannot be determined easily. 
+            - Examples causing prediction
+                - Minimum or slightly over minimum lethality available for attack.
+                - Risk is higher than available lethality (e.g. 2 to 1).
+                - Scouted enemy defense composition is good for available lethality (e.g. enemy has all anti-infantry, and we have mostly infantry).
+    
+        - Medium : This attack is predicted to have at least some effect on the enemy. Whether or not the enemy will completely defeat the attack or not cannot be determined easily.
+            - Examples causing prediction
+                - Adequate lethality available for attack.
+                - Risk is equal to or close to available lethality (e.g. 1 to 1).
+    
         - High : This attack is predicted to have a strong effect on the enemy. The enemy will have trouble defeating this attack, unless the landscape of available information changes.
+            - Examples causing prediction
+                - More than adequate lethality available for attack.
+                - Risk is below to available lethality (e.g. 1 to 2).
+                - Scouted enemy defense composition is poor for available lethality (e.g. enemy has mostly anti-air, and we have almost no air troops).
+    
         - Overwhelming: This attack is predicted to have an overwhelmingly strong effect on the enemy. There is very little chance that the enemy will be able to defeat this attack, even if the landscape changes.
+            - Examples causing prediction
+                - Overwhelming lethality available for attack (more than we know what to do with).
+                - Risk is well below to available lethality (e.g. 1 to 4).
+                - Scouted enemy defense composition is extremely poor for available lethality (e.g. enemy has all anti-air, and we have almost no air troops and vehicles that can easily destroy anti-air turrets).
+    
+    
 
     - Notes
         - Low/Medium and possibly None attack strengths may be useful for distraction from a larger attack.
