@@ -116,7 +116,10 @@ Rough Report/Response Model:
                 - Risk is well below to available lethality (e.g. 1 to 4).
                 - Scouted enemy defense composition is extremely poor for available lethality (e.g. enemy has all anti-air, and we have almost no air troops and vehicles that can easily destroy anti-air turrets).
     
-    
-
     - Notes
         - Low/Medium and possibly None attack strengths may be useful for distraction from a larger attack.
+
+- **Issued Attack**
+    - The A.I will use an attack's predicted strength and reward value to determine whether or not it should issue the attack.
+        - This will help give a better understanding of our and the enemy's available resources (heavily determined by risk)
+        - If the strength is high but reward is very low, the attack might not be worth it.
