@@ -123,3 +123,7 @@ Rough Report/Response Model:
     - The A.I will use an attack's predicted strength and reward value to determine whether or not it should issue the attack.
         - This will help give a better understanding of our and the enemy's available resources (heavily determined by risk)
         - If the strength is high but reward is very low, the attack might not be worth it.
+
+- **Attack Follow through**
+    - If an attack is successful (attack location is reached and all enemies at that location are destroyed), then the attack will have to react and move to a new location.
+    - Attack will report any damage taken, and the location that the damage came from (attacker). Once an attack is deemed successful, the A.I will see where the most damage was issued from and issue a new AttackMove order in that direction.
