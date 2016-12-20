@@ -32,12 +32,12 @@ Ideas to Consider:
 Adopted an XML format for gene generation, this allows us to have a more refined and useful gene bank. 
 Originally we had 12 genes with a range of 0-100, now we're using 33 genes with variable ranges.The effect:
 
-Old search space: 100^12
+Old search space: 1x10^24
 
 1,000,000,000,000,000,000,000,000
 
 New Search space:
-
+5.8 x10^18
 5,824,280,218,096,893,952
 
 
