@@ -9,6 +9,7 @@ Run 16, fitness=marmels, faction=russia, SpawnPoint=0, Pop=100, SelectMethod=Ran
 All result sets stored/shared at:
 [Results Storage](https://drive.google.com/folderview?id=0BwxDk7Qh1D31Q3A3NDNRT2M4R1k&usp=sharing)
 MYSQL db  can be accessed by mensoid79.ddns.net:13306
+web address now updated to JeffGreener.ddns.net:13306
 DB:mydb
 user:OpenRaReader
 pass:!OpenRaReader1
