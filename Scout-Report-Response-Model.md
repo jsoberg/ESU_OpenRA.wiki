@@ -127,3 +127,4 @@ Rough Report/Response Model:
 - **Attack Follow through**
     - If an attack is successful (attack location is reached and all enemies at that location are destroyed), then the attack will have to react and move to a new location.
     - Attack will report any damage taken, and the location that the damage came from (attacker). Once an attack is deemed successful, the A.I will see where the most damage was issued from and issue a new AttackMove order in that direction.
+        - If sufficient attacker information is not available, the attack will continue to the best nearest reported cell.
