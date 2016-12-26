@@ -40,4 +40,12 @@ New Search space:
 5.8 x10^18
 5,824,280,218,096,893,952
 
+12/26/2016
+Implemented 2 new selection methods and extensive logging in all 3 used methods. 
+1) RankHybrid Selection:
+      forces top 15% of the previous generations to be present in the new generation before continuing with the rank selection method for remaining populations size
+2)Direct Mutation selection, 
+  Population size must be a min of 10*#of genes
+  For as many chromosomes as possible of the original population, each gene is modified by a step + & - of size 1,2,3,5,10 assuming we haven't already tested that exact combination already this generates 10 mutations per gene and are added into the next generation. The hope is this will narrow in on an ideal chromosome, random fill in of the differential will provide new unrelated values. Permutations come in the fact that a mutation of once of these is improved and becomes the new best performer, when then has all other genes modified. The larger steps provide a course adjustment looking for improvement. 
 
+Extensive logging of populations after sorting, and all random values used in the creation of the next generation will allow us to identify any issues in the production of next generations.
