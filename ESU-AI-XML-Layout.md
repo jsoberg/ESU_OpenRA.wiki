@@ -80,7 +80,7 @@
 				<Max>40</Max>
 				<Step>1</Step>
 			</Gene>
-                        <Gene index ="13">
+			<Gene index ="13">
 				<Name>DistanceToMoveAttack</Name>
 				<Min>1</Min>
 				<Max>20</Max>
