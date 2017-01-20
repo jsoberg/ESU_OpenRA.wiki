@@ -2,85 +2,85 @@
 	<Chromosomes>
 	<Chromosome name="EsuAI">
 		<Genes Min="1" Max="100" step="1" Count="10">
-			<Gene index="0">
+			<Gene index="0" name="Minimum Excess Power">
 				<Name>MinimumExcessPower</Name>
 				<Min>0</Min>
 				<Max>100</Max>
 				<Step>10</Step>
 			</Gene>
-			<Gene index ="1">
+			<Gene index ="1" name="Should Produce Scout Before Refinery">
 				<Name>ShouldProduceScoutBeforeRefinery</Name>
 				<Min>0</Min>
 				<Max>1</Max>
 				<Step>1</Step>
 			</Gene>
-			<Gene index ="2">
+			<Gene index ="2" name="Percentage of Resources to Spend on Defensive Buildings">
 				<Name>PercentageOfResourcesToSpendOnDefensiveBuildings</Name>
 				<Min>0</Min>
 				<Max>30</Max>
 				<Step>2</Step>
 			</Gene>
-			<Gene index ="3">
+			<Gene index ="3" name="Defensive Building Placement">
 				<Name>DefensiveBuildingPlacement</Name>
 				<Min>0</Min>
 				<Max>2</Max>
 				<Step>1</Step>
 			</Gene>
-			<Gene index ="4">
+			<Gene index ="4" name="Number of Scouts to Produce">
 				<Name>NumberOfScoutsToProduce</Name>
 				<Min>1</Min>
 				<Max>8</Max>
 				<Step>1</Step>
 			</Gene>
-			<Gene index ="5">
+			<Gene index ="5" name="Normal Building Placement Rule">
 				<Name>NormalBuildingPlacement</Name>
 				<Min>0</Min>
 				<Max>1</Max>
 				<Step>1</Step>
 			</Gene>
-			<Gene index ="6">
+			<Gene index ="6" name="Amount of Resources to Have Before Next Production">
 				<Name>AmountOfResourcesToHaveBeforeNextProduction</Name>
 				<Min>0</Min>
 				<Max>1000</Max>
 				<Step>100</Step>
 			</Gene>
-			<Gene index ="7">
+			<Gene index ="7" name="Scout Recommendation Importance Multiplier">
 				<Name>ScoutRecommendationImportanceMultiplier</Name>
 				<Min>0</Min>
 				<Max>40</Max>
 				<Step>5</Step>
 			</Gene>
-			<Gene index ="8">
+			<Gene index ="8" name="Minimum Number of Refineries">
 				<Name>MinNumRefineries</Name>
 				<Min>1</Min>
 				<Max>6</Max>
 				<Step>1</Step>
 			</Gene>
-			<Gene index ="9">
+			<Gene index ="9" name="Minimum Number of Harvesters">
 				<Name>MinNumHarvesters</Name>
 				<Min>1</Min>
 				<Max>6</Max>
 				<Step>1</Step>
 			</Gene>
-			<Gene index ="10">
+			<Gene index ="10" name="Excess Resource Level">
 				<Name>ExcessResourceLevel</Name>
 				<Min>0</Min>
 				<Max>2000</Max>
 				<Step>100</Step>
 			</Gene>
-			<Gene index ="11">
+			<Gene index ="11" name="Harvester Scout Recommendation Importance Multiplier">
 				<Name>HarvesterScoutRecommendationImportanceMultiplier</Name>
 				<Min>0</Min>
 				<Max>40</Max>
 				<Step>5</Step>
 			</Gene>
-			<Gene index ="12">
+			<Gene index ="12" name="Defense Lethality Coverage Rule">
 				<Name>DefenseLethalityCoverage</Name>
 				<Min>0</Min>
 				<Max>40</Max>
 				<Step>1</Step>
 			</Gene>
-			<Gene index ="13">
+			<Gene index ="13" name="Distance to Move Attack">
 				<Name>DistanceToMoveAttack</Name>
 				<Min>1</Min>
 				<Max>20</Max>
@@ -88,4 +88,4 @@
 			</Gene>
 		</Genes>
 	</Chromosome>
-	</Chromosomes>
+        </Chromosomes>
