@@ -8,3 +8,5 @@ The following data will be logged to compile the information necessary to know w
 * Was damaged unit killed (bool)
 
 When the game starts up (and possibly on an interval), an asynchronous task can be launched to query for all of this data and compile a unit distribution that can be used when choosing individual units to produce. It may be useful to add more information than this for statistic purposes.
+
+Work for this will be tracked in [Issue #54](https://github.com/jsoberg/ESU_OpenRA/issues/54).
