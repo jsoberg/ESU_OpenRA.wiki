@@ -7,7 +7,7 @@ The following data will be logged to compile the information necessary to know w
 * Damage (int)
 * Was damaged unit killed (bool)
 
-    Example data pulled from a single game can be viewed [here](https://github.com/jsoberg/ESU_OpenRA/files/722329/UnitDamagaDataLogExample.xlsx).
+    Example data pulled from a single game can be viewed [here](https://github.com/jsoberg/ESU_OpenRA/files/725290/UnitDamagaDataLogExample_r1.xlsx).
 
 When the game starts up (and possibly on an interval), an asynchronous task can be launched to query for all of this data and compile a unit distribution that can be used when choosing individual units to produce. It may be useful to add more information than this for statistic purposes.
 
