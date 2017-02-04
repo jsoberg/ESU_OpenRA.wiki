@@ -86,6 +86,12 @@
 				<Max>20</Max>
 				<Step>1</Step>
 			</Gene>
+			<Gene index ="14" name="Predicted Attack Strength To Launch Attack">
+				<Name>PredictedAttackStrengthNeededToLaunchAttack</Name>
+				<Min>0</Min>
+				<Max>4</Max>
+				<Step>1</Step>
+			</Gene>
 		</Genes>
 	</Chromosome>
         </Chromosomes>
