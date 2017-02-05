@@ -86,7 +86,13 @@
 				<Max>20</Max>
 				<Step>1</Step>
 			</Gene>
-			<Gene index ="14" name="Predicted Attack Strength To Launch Attack">
+			<Gene index ="14" name="Percentage of units to build randomly">
+				<Name>UnitProductionRandomPercent</Name>
+				<Min>1</Min>
+				<Max>10</Max>
+				<Step>1</Step>
+			</Gene>
+			<Gene index ="15" name="Predicted Attack Strength To Launch Attack">
 				<Name>PredictedAttackStrengthNeededToLaunchAttack</Name>
 				<Min>0</Min>
 				<Max>4</Max>
