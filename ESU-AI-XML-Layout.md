@@ -98,13 +98,13 @@
 				<Max>4</Max>
 				<Step>1</Step>
 			</Gene>
-                        <Gene index ="16" name="Minimum Attack Lethality">
+			<Gene index ="16" name="Minimum Attack Lethality">
 				<Name>MinimumLethality</Name>
 				<Min>0</Min>
 				<Max>1500</Max>
 				<Step>50</Step>
 			</Gene>
-                        <Gene index ="17" name="Attack Lethality Step">
+			<Gene index ="17" name="Attack Lethality Step">
 				<Name>LethalityStep</Name>
 				<Min>0</Min>
 				<Max>500</Max>
