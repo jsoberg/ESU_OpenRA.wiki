@@ -110,6 +110,12 @@
 				<Max>500</Max>
 				<Step>50</Step>
 			</Gene>
+			<Gene index ="18" name="Percentage of Vehicle to Produce for Distribution">
+				<Name>PercentageOfVehiclesToProduceForDistribution</Name>
+				<Min>5</Min>
+				<Max>95</Max>
+				<Step>5</Step>
+			</Gene>
 		</Genes>
 	</Chromosome>
         </Chromosomes>
