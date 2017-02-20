@@ -77,7 +77,7 @@
 			<Gene index ="12" name="Defense Lethality Coverage Rule">
 				<Name>DefenseLethalityCoverage</Name>
 				<Min>0</Min>
-				<Max>40</Max>
+				<Max>10</Max>
 				<Step>1</Step>
 			</Gene>
 			<Gene index ="13" name="Distance to Move Attack">
