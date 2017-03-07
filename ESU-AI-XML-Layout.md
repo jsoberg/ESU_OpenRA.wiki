@@ -23,7 +23,7 @@
 			<Gene index ="3" name="Defensive Building Placement">
 				<Name>DefensiveBuildingPlacement</Name>
 				<Min>0</Min>
-				<Max>2</Max>
+				<Max>3</Max>
 				<Step>1</Step>
 			</Gene>
 			<Gene index ="4" name="Number of Scouts to Produce">
