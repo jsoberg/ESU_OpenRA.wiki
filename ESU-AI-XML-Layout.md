@@ -110,6 +110,12 @@
 				<Max>10000</Max>
 				<Step>500</Step>
 			</Gene>
+                        <Gene index ="18" name="Number of Units to produce for rush force">
+				<Name>NumberOfRushUnits</Name>
+				<Min>0</Min>
+				<Max>20</Max>
+				<Step>5</Step>
+			</Gene>
 		</Genes>
 	</Chromosome>
         </Chromosomes>
